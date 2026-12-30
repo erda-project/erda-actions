@@ -18,6 +18,10 @@ accessibleAPIs:
   - path: /api/runtimes
     method: POST
     schema: http
+  # cancel deployment
+  - path: /api/deployments/<deploymentId>/actions/cancel
+    method: POST
+    schema: http
 
 outputs:
   - name: runtime_id
